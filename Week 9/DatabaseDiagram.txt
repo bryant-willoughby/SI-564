@@ -1,0 +1,104 @@
+Database Modeling Practice 
+
+Ex: Classes and instructors 
+
+Classes 
+- id (PK)
+- catalog_nbr
+- sectionnbr
+- term 
+- room 
+- descrp
+- credit 
+
+1, 564, 001, WN2026, 1125, "SQL and D...", 1.5
+2, 504, 001, WN2026, 1125, "server shell and git...", 1.5
+3, 602, 001, WN2026, 1125, "Math", 3 
+
+Instructors 
+- id (PK)
+- name 
+- office_location
+- job_title
+- phone
+
+1, Michael Hess, 5528, CIO, 734-661-2833
+2, Anna Vento, 5527, Lec 1, 248-321-3914
+3, Alex ........
+4, Zoha, .......
+
+instructor_class
+- id 
+- class_id 
+- instructor_id 
+- role
+
+1, 1, 1
+2, 1, 2
+3, 2, 1
+4, 2, 2
+5, 3, 3
+6, 1, 4, "GSI"
+
+
+select * from classes c join instructor_class ic on c.id = ic.class_id join 
+instructor i on i.id = ic.instructor_id 
+
+
+Ex 2: What TV shows do people like? 
+
+
+show 
+- id 
+- title 
+- year 
+- descrption
+
+1, friends, 2000, "a show about friends"
+
+genre 
+- id 
+- genre_name
+
+show_genre 
+- id 
+- show_id 
+- genre_id 
+
+people 
+- id 
+- name 
+- location 
+
+likes 
+- id 
+- people_id 
+- show_id
+
+
+
+Ex 3: Polls 
+
+poll 
+- id 
+- name 
+- owner_persons_id
+
+persons
+
+answers 
+- id 
+- name 
+- points 
+
+poll_answers 
+- id 
+- persons_id 
+- answers_id
+
+
+
+
+
+
+

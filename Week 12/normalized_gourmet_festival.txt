@@ -1,0 +1,84 @@
+
+Gourmet Food Festival - Normalized Database Schema
+
+----------------------------------------
+TABLE: Attendees
+Fields:
+- AttendeeID (PK)
+- AttendeeName
+- AttendeeEmail
+
+Sample Records:
+F001, Riley Johnson, riley@example.com
+F003, Casey White, casey@example.com
+
+----------------------------------------
+TABLE: Chefs
+Fields:
+- ChefID (PK)
+- ChefName
+
+Sample Records:
+C001, Chef Ramsey
+C003, Chef Martinez
+
+----------------------------------------
+TABLE: Locations
+Fields:
+- LocationID (PK)
+- LocationName
+
+Sample Records:
+L001, Downtown Pavilion
+L002, Beachside Venue
+
+----------------------------------------
+TABLE: Stalls
+Fields:
+- StallID (PK)
+- StallName
+- ChefID (FK -> Chefs.ChefID)
+- LocationID (FK -> Locations.LocationID)
+
+Sample Records:
+S001, Taco Stand, C001, L001
+S002, BBQ Grill, C003, L002
+
+----------------------------------------
+TABLE: Dishes
+Fields:
+- DishID (PK)
+- DishName
+
+Sample Records:
+D001, Tacos
+D002, BBQ Ribs
+
+----------------------------------------
+TABLE: Tickets
+Fields:
+- TicketID (PK)
+- AttendeeID (FK -> Attendees.AttendeeID)
+- StallID (FK -> Stalls.StallID)
+- DishID (FK -> Dishes.DishID)
+
+Sample Records:
+FT001, F001, S001, D001
+FT003, F003, S002, D002
+
+----------------------------------------
+RELATIONSHIPS:
+- Attendees (1) --- (M) Tickets
+- Stalls (1) --- (M) Tickets
+- Chefs (1) --- (M) Stalls
+- Locations (1) --- (M) Stalls
+- Dishes (1) --- (M) Tickets
+
+-----------------------------------------
+NOTES 
+- Stalls needs ChefID (FK) and LocationID (FK) b/c one stall belongs to 
+  one chef and locaiton 
+- Tickets is a transaction (bridge) table; it records the relationship 
+  between an attendee, a stall, and a dish for a specific ticket 
+- Normalized approach to avoid repeating chef and location names in 
+  every ticket row (as seen in raw file)

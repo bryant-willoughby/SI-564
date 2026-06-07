@@ -1,0 +1,115 @@
+EmpID  EmpName        EmpPhone     ProjectNum  ProjectName     ProjectDuration  DeptID  DeptName  DeptLocation   ManagerID  ManagerName     ManagerPhone
+101    John Smith     1234567890   P001        Alpha Project   6 months         D01     HR        New York       201        Alice Brown     9876543210
+102    Jane Doe       1231231234   P001        Alpha Project   6 months         D01     HR        New York       201        Alice Brown     9876543210
+103    Jack Ryan      2342342345   P002        Beta Project    8 months         D02     IT        San Francisco  202        Bob White       8765432109
+104    Mary Jones     3453453456   P002        Beta Project    8 months         D02     IT        San Francisco  202        Bob White       8765432109
+105    Anna Taylor    4564564567   P003        Gamma Project   4 months         D03     Finance   Chicago        203        Charlie Black   7654321098
+106    Tom Brown      5675675678   P003        Gamma Project   4 months         D03     Finance   Chicago        203        Charlie Black   7654321098
+
+
+Idea using Foreign Keys 
+Employee
+- EmpID (PK)
+- EmpName
+- EmpPhone
+
+Example:
+101, John Smith, 1234567890
+
+Manager
+- ManagerID (PK)
+- ManagerName
+- ManagerPhone
+
+Example:
+201, Alice Brown, 9876543210
+
+Department
+- DeptID (PK)
+- DeptName
+- DeptLocation
+- ManagerID (FK)
+
+Example:
+D01, HR, New York, 201
+
+Project
+- ProjectNum (PK)
+- ProjectName
+- ProjectDuration
+- DeptID (FK)
+
+Example:
+P001, Alpha Project, 6 months, D01
+
+
+EmployeeProject
+- EmpProjectID (PK)
+- EmpID (FK)
+- ProjectNum (FK)
+
+Example:
+1, 101, P001
+
+EmployeeProject is necessary because Employee and Project have a many-to-many relationship. 
+An employee may work on multiple projects, and a project may include multiple employees. 
+The connector table stores each employee-project assignment without repeating project or employee details.
+
+Answer from Lecture
+
+employee 
+- id
+- first_name
+- last_name
+- phone 
+- start_date
+- dob
+
+1, Micahel, Hess, 734-...
+
+depts
+- id 
+- name 
+
+1, PMO
+
+employee_dept 
+- id 
+- start_date
+- end_date
+- employee_id 
+- dept_id 
+
+1, 2020-01-01, null, 1, 1
+
+project
+- id
+- name
+- projectlength_months
+
+1, alpha, 6
+
+project_dept
+- id 
+- start_date
+- end_date
+- project_id
+- dept_id
+
+project_manager 
+- id 
+- start_date 
+- end_date
+- employee_id 
+- project_id
+
+department
+- id
+- name
+- location
+
+manager
+- id
+- name
+- phone_number
+

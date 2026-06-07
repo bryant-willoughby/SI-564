@@ -1,0 +1,19 @@
+team_id,Rk,School,W,L,W-L%,Made_NCAA_Tournament,Reg_Season_Champion,Conf_Tournament_Champion
+1,1,Duke,17,1,.944,Yes,Yes,Yes
+2,2,Virginia,15,3,.833,Yes,No,No
+3,3,Miami (FL),13,5,.722,Yes,No,No
+4,4,North Carolina,12,6,.667,Yes,No,No
+5,4,Clemson,12,6,.667,Yes,No,No
+6,6,Louisville,11,7,.611,Yes,No,No
+7,7,NC State,10,8,.556,Yes,No,No
+8,7,Florida State,10,8,.556,No,No,No
+9,9,California,9,9,.500,No,No,No
+10,9,Stanford,9,9,.500,No,No,No
+11,11,Virginia Tech,8,10,.444,No,No,No
+12,11,Southern Methodist,8,10,.444,Yes,No,No
+13,13,Wake Forest,7,11,.389,No,No,No
+14,14,Syracuse,6,12,.333,No,No,No
+15,15,Pittsburgh,5,13,.278,No,No,No
+16,16,Notre Dame,4,14,.222,No,No,No
+17,16,Boston College,4,14,.222,No,No,No
+18,18,Georgia Tech,2,16,.111,No,No,No

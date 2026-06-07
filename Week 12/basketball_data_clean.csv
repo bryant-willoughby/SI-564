@@ -1,0 +1,8 @@
+GameID,GameDate,Opponent,OpponentConference,Arena,ArenaCity,ArenaState,ArenaCapacity,PlayerID,PlayerName,PlayerHometown,PlayerHomeState,JerseyNumber,Position,PlayerClass,HeadCoach,CoachWinTotal,PointsScored,Rebounds,Assists,FGPercent,Result,FinalScore,Big10Standing,Sponsors
+1001,12/2/2024,Michigan State,Big Ten,Crisler Center,Ann Arbor,MI,12707,201,Tre Donaldson,Orlando,FL,3,Guard,Junior,Dusty May,142,22,4,7,0.52,W,78-72,3rd,Nike; Meijer; Blue Cross
+1001,12/2/2024,Michigan State,Big Ten,Crisler Center,Ann Arbor,MI,12707,205,Vlad Goldin,Moscow,Russia,50,Center,Senior,Dusty May,142,18,11,2,0.6,W,78-72,3rd,Nike; Meijer; Blue Cross
+1002,12/9/2024,Ohio State,Big Ten,Value City Arena,Columbus,OH,18809,201,Tre Donaldson,Orlando,FL,3,Guard,Junior,Dusty May,142,15,3,9,0.48,L,65-70,3rd,Nike; Meijer; Blue Cross
+1002,12/9/2024,Ohio State,Big Ten,Value City Arena,Columbus,OH,18809,210,Danny Wolf,Santa Cruz,CA,1,Forward,Junior,Dusty May,142,20,13,5,0.55,L,65-70,3rd,Nike; Meijer; Blue Cross
+1003,1/5/2025,Purdue,Big Ten,Crisler Center,Ann Arbor,MI,12707,201,Tre Donaldson,Orlando,FL,3,Guard,Junior,Dusty May,143,25,2,8,0.56,W,82-75,2nd,Nike; Meijer; Blue Cross
+1003,1/5/2025,Purdue,Big Ten,Crisler Center,Ann Arbor,MI,12707,205,Vlad Goldin,Moscow,Russia,50,Center,Senior,Dusty May,143,16,14,1,0.5,W,82-75,2nd,Nike; Meijer; Blue Cross
+1003,1/5/2025,Purdue,Big Ten,Crisler Center,Ann Arbor,MI,12707,210,Danny Wolf,Santa Cruz,CA,1,Forward,Junior,Dusty May,143,12,9,4,0.45,W,82-75,2nd,Nike; Meijer; Blue Cross

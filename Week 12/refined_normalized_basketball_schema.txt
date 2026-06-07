@@ -1,0 +1,125 @@
+
+REFINED NORMALIZED DATABASE SCHEMA (Basketball Data)
+
+----------------------------------------
+TABLE: Conferences
+Fields:
+- ConferenceID (PK)
+- ConferenceName
+
+Sample Records:
+C01, Big Ten
+
+----------------------------------------
+TABLE: Arenas
+Fields:
+- ArenaID (PK)
+- ArenaName
+- ArenaCity
+- ArenaState
+- ArenaCapacity
+
+Sample Records:
+A001, Crisler Center, Ann Arbor, MI, 12707
+A002, Value City Arena, Columbus, OH, 18809
+
+----------------------------------------
+TABLE: Coaches
+Fields:
+- CoachID (PK)
+- CoachName
+
+Sample Records:
+HC01, Dusty May
+
+----------------------------------------
+TABLE: Opponents
+Fields:
+- OpponentID (PK)
+- OpponentName
+- ConferenceID (FK -> Conferences.ConferenceID)
+
+Sample Records:
+O001, Michigan State, C01
+O002, Ohio State, C01
+
+----------------------------------------
+TABLE: Players
+Fields:
+- PlayerID (PK)
+- PlayerName
+- PlayerHometown
+- PlayerHomeState
+- JerseyNumber
+- Position
+- PlayerClass
+
+Sample Records:
+201, Tre Donaldson, Orlando, FL, 3, Guard, Junior
+205, Vlad Goldin, Moscow, Russia, 50, Center, Senior
+
+----------------------------------------
+TABLE: Games
+Fields:
+- GameID (PK)
+- GameDate
+- OpponentID (FK -> Opponents.OpponentID)
+- ArenaID (FK -> Arenas.ArenaID)
+- CoachID (FK -> Coaches.CoachID)
+- CoachWinTotal
+- Result
+- FinalScore
+- Big10Standing
+
+Sample Records:
+1001, 2024-12-02, O001, A001, HC01, 142, W, 78-72, 3rd
+1002, 2024-12-09, O002, A002, HC01, 142, L, 65-70, 3rd
+
+----------------------------------------
+TABLE: PlayerGameStats
+Fields:
+- GameID (PK, FK -> Games.GameID)
+- PlayerID (PK, FK -> Players.PlayerID)
+- PointsScored
+- Rebounds
+- Assists
+- FGPercent
+
+Sample Records:
+1001, 201, 22, 4, 7, 0.520
+1001, 205, 18, 11, 2, 0.600
+
+----------------------------------------
+TABLE: Sponsors
+Fields:
+- SponsorID (PK)
+- SponsorName
+
+Sample Records:
+S001, Nike
+S002, Meijer
+S003, Blue Cross
+
+----------------------------------------
+TABLE: GameSponsors
+Fields:
+- GameID (PK, FK -> Games.GameID)
+- SponsorID (PK, FK -> Sponsors.SponsorID)
+
+Sample Records:
+1001, S001
+1001, S002
+1001, S003
+
+----------------------------------------
+RELATIONSHIPS:
+- Conferences (1) --- (M) Opponents
+- Opponents (1) --- (M) Games
+- Arenas (1) --- (M) Games
+- Coaches (1) --- (M) Games
+- Games (1) --- (M) PlayerGameStats
+- Players (1) --- (M) PlayerGameStats
+- Games (1) --- (M) GameSponsors
+- Sponsors (1) --- (M) GameSponsors
+
+----------------------------------------
